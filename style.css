@@ -1,0 +1,15 @@
+   .top{
+    height: 500px;
+    background-color: rgb(95, 151, 38);
+    width: 80%;
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-top: 20PX;
+    color: blue;
+    text-align: center;
+    padding: 30px;
+    border-radius:20px;
+    border:solid red
+
+}
+    
